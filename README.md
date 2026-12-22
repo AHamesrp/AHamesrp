@@ -10,8 +10,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![POWERSHELL](https://img.shields.io/badge/POWERSHELL-0078D4?style=for-the-badge&logo=powershell&logoColor=white)
+![POWERSHELL](https://img.shields.io/badge/Powershell-0078D4?style=for-the-badge&logo=powershell&logoColor=white)
 
 ## 🎓 Education
 
